@@ -22,3 +22,10 @@ video_list.txt
 # Symbolic link
 zeb
 data
+checkpoints/depth_anything_v2_vitl.pth
+**/__pycache__
+.venv
+.vscode
+.insertany3d_reconstruction_complete
+assets/
+depthanythingv2/checkpoints/
